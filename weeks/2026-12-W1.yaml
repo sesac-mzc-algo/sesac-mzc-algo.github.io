@@ -1,0 +1,124 @@
+topic: tree
+topic-name: 트리
+start: 2026-11-30
+end: 2026-12-06
+suggestions:
+  - id: leetcode-104
+    source: leetcode
+    title: 104. Maximum Depth of Binary Tree
+    url: https://leetcode.com/problems/maximum-depth-of-binary-tree/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42892
+    source: programmers
+    title: 길 찾기 게임
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42892
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-114
+    source: leetcode
+    title: 114. Flatten Binary Tree to Linked List
+    url: https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-124
+    source: leetcode
+    title: 124. Binary Tree Maximum Path Sum
+    url: https://leetcode.com/problems/binary-tree-maximum-path-sum/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-108
+    source: leetcode
+    title: 108. Convert Sorted Array to Binary Search Tree
+    url: https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-427
+    source: leetcode
+    title: 427. Construct Quad Tree
+    url: https://leetcode.com/problems/construct-quad-tree/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-1028
+    source: leetcode
+    title: 1028. Recover a Tree From Preorder Traversal
+    url: https://leetcode.com/problems/recover-a-tree-from-preorder-traversal/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-100
+    source: leetcode
+    title: 100. Same Tree
+    url: https://leetcode.com/problems/same-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-117
+    source: leetcode
+    title: 117. Populating Next Right Pointers in Each Node II
+    url: https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-987
+    source: leetcode
+    title: 987. Vertical Order Traversal of a Binary Tree
+    url: https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-637
+    source: leetcode
+    title: 637. Average of Levels in Binary Tree
+    url: https://leetcode.com/problems/average-of-levels-in-binary-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-199
+    source: leetcode
+    title: 199. Binary Tree Right Side View
+    url: https://leetcode.com/problems/binary-tree-right-side-view/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-108
+    source: leetcode
+    title: 108. Convert Sorted Array to Binary Search Tree
+    url: https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-1146
+    source: leetcode
+    title: 1146. Snapshot Array
+    url: https://leetcode.com/problems/snapshot-array/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-205
+    source: leetcode
+    title: 205. Isomorphic Strings
+    url: https://leetcode.com/problems/isomorphic-strings/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-502
+    source: leetcode
+    title: 502. IPO
+    url: https://leetcode.com/problems/ipo/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-58
+    source: leetcode
+    title: 58. Length of Last Word
+    url: https://leetcode.com/problems/length-of-last-word/
+    difficulty: 1
+    label: Easy
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-58
+  myh7754:
+    picked: []
+    random: leetcode-502
+  perish95:
+    picked: []
+    random: leetcode-1146
+  pinodo:
+    picked: []
+    random: leetcode-108
+  sjungwon03:
+    picked: []
+    random: leetcode-205
